@@ -70,8 +70,7 @@
   url = {https://www.frontiersin.org/articles/10.3389/fonc.2023.1238824},
   urldate = {2023-10-26},
   abstract = {ObjectiveWe apply the superiorization methodology to the constrained intensity-modulated radiation therapy (IMRT) treatment planning problem. Superiorization combines a feasibility-seeking projection algorithm with objective function reduction: The underlying projection algorithm is perturbed with gradient descent steps to steer the algorithm towards a solution with a lower objective function value compared to one obtained solely through feasibility-seeking.ApproachWithin the open-source inverse planning toolkit matRad, we implement a prototypical algorithmic framework for superiorization using the well-established Agmon, Motzkin, and Schoenberg (AMS) feasibility-seeking projection algorithm and common nonlinear dose optimization objective functions. Based on this prototype, we apply superiorization to intensity-modulated radiation therapy treatment planning and compare it with (i) bare feasibility-seeking (i.e., without any objective function) and (ii) nonlinear constrained optimization using first-order derivatives. For these comparisons, we use the TG119 water phantom, the head-and-neck and the prostate patient of the CORT dataset.Main resultsBare feasibility-seeking with AMS confirms previous studies, showing it can find solutions that are nearly equivalent to those found by the established piece-wise least-squares optimization approach. The superiorization prototype solved the linearly constrained planning problem with similar dosimetric performance to that of a general-purpose nonlinear constrained optimizer while showing smooth convergence in both constraint proximity and objective function reduction.SignificanceSuperiorization is a useful alternative to constrained optimization in radiotherapy inverse treatment planning. Future extensions with other approaches to feasibility-seeking, e.g., with dose-volume constraints and more sophisticated perturbations, may unlock its full potential for high performant inverse treatment planning.},
-  userb = {{writing – review & editing, conceptualization, software, methodology, supervision, funding acquisition}},
-  keywords = {⛔ No DOI found}
+  userb = {{writing – review & editing, conceptualization, software, methodology, supervision, funding acquisition}}
 }
 
 @inproceedings{Becher2024,
@@ -854,18 +853,21 @@
   userb = {{writing – review & editing, conceptualization, software, methodology, supervision, funding acquisition}}
 }
 
-@online{Ortkamp2026a,
+@article{Ortkamp2026a,
+  type = {{accepted preprint}},
   title = {Comparing local and global optimization reveals untapped hybrid potentials for machine learning-based inverse planning},
   author = {Ortkamp, Tim and Leininger, Florian and Liao, Zhongxing and Wahl, Niklas and Ajdari, Ali},
   date = {2026-10-21},
+  journaltitle = {Frontiers in Oncology},
+  shortjournal = {Front. Oncol.},
   eprint = {2610.30424},
   eprinttype = {arXiv},
   eprintclass = {physics.med-ph},
-  doi = {10.48550/arXiv.2610.30424},
-  url = {http://arxiv.org/abs/2610.30424},
+  publisher = {Frontiers},
+  doi = {10.3389/fonc.2026.1925345},
+  url = {https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1925345/},
   urldate = {2026-10-24},
   abstract = {Machine learning (ML) models for normal tissue complication probability (NTCP) can be embedded directly into inverse treatment planning, but the resulting optimization problems are generally nonconvex, and the choice between global and local optimization involves a trade-off between optimality guarantees and computational cost. Two open-source frameworks for ML-based inverse planning were compared: OptiCL (global mixed-integer optimization via constraint learning) and pyanno4rt (local nonlinear optimization via end-to-end differentiation). Logistic regression, linear support vector machine, and feed-forward neural network NTCP models for grade 2+ xerostomia and grade 2+ radiation pneumonitis were embedded. Plan optimization was performed for eight head-and-neck (HN) photon cases and seven lung proton cases. The plans were compared by target coverage, OAR dose metrics, spatial dose agreement, post-hoc predicted NTCP, and runtime. A projection-based gradient approximation was introduced to embed decision trees. In addition to that, warm-starting, constraint strengthening, and pruning were investigated as hybrid strategies for combining local and global optimization. Comparing OptiCL and pyanno4rt across the HN and lung treatment plans revealed broadly consistent dose distributions. Mean differences (OptiCL- pyanno4rt [95\% CI]) were small: for HN cases, -0.16 Gy [-0.37, 0.06] (parotid) and -0.00 Gy [-0.01, 0.00] (PTV); for lung cases, -0.52 Gy [-1.10, 0.06] (total lung) and -0.04 Gy [-0.07, -0.01] (PTV). Mean NTCP differences amounted to -0.08 p.p. [-0.49, 0.33] (HN) and -1.73 p.p. [-2.68, -0.77] (lung). OptiCL tended toward lower OAR doses and predicted NTCP, but required higher wall-clock runtime. Hybridization of the decision tree-based HN plan eliminated 80\% of binary decision variables without compromising plan quality.},
-  pubstate = {prepublished},
   userb = {{Conceptualization, Methodology, Supervision, Writing – review \& editing}},
   keywords = {Physics - Medical Physics}
 }

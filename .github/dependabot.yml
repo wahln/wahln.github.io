@@ -1,0 +1,27 @@
+version: 2
+updates:
+  # GitHub Actions used by the workflows in .github/workflows
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
+
+  # Ruby gems: the al-folio theme itself (al_folio_core and the al_* plugin
+  # gems, pinned exactly in the Gemfile) plus Jekyll and its plugins.
+  # PRs touching Gemfile/Gemfile.lock also run the al-folio upgrade audit
+  # (upgrade-check.yml) and a full test build (deploy.yml).
+  - package-ecosystem: bundler
+    directory: /
+    schedule:
+      interval: weekly
+    # Raise the exact "= x.y.z" pins in the Gemfile, not only the lockfile.
+    versioning-strategy: increase
+    groups:
+      # A dependency goes to the first group it matches.
+      al-folio:
+        patterns: ["al_*"]
+      jekyll-and-plugins:
+        patterns: ["*"]

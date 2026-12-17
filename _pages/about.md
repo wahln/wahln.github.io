@@ -8,13 +8,16 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  address: >
-    <p>work address:</p>
-    <p>Deutsches Krebsforschungszentrum</p>
-    <p>INF 223 (REZ)</p>
-    <p>69120 Heidelberg</p>
+  more_info: >
+    <p>work address:<br>
+    Deutsches Krebsforschungszentrum<br>
+    INF 223 (REZ)<br>
+    69120 Heidelberg</p>
 
-news: true  # includes a list of news items
+announcements:
+  enabled: true # includes a list of news items
+  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  limit: 5 # leave blank to include all the news in the `_news` folder
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---

@@ -5,3 +5,8 @@ _site/
 
 # Local-only Jekyll dev overrides (kept off GitHub / production builds)
 _config_dev.yml
+
+# local builds / al-folio tooling
+vendor/
+node_modules/
+al-folio-upgrade-report.md

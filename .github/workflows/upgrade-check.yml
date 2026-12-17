@@ -1,0 +1,36 @@
+name: al-folio upgrade audit
+# Flags blocking config problems and local overrides (e.g. _layouts/bib.liquid)
+# whose upstream gem file changed since it was last reviewed.
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "_config.yml"
+      - "_includes/**"
+      - "_layouts/**"
+      - "Gemfile"
+      - "Gemfile.lock"
+      - ".al-folio-overrides.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  upgrade-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3.11"
+          bundler-cache: true
+
+      - name: Run upgrade audit
+        run: bundle exec al-folio upgrade audit
+
+      - name: Audit local overrides
+        run: bundle exec al-folio upgrade overrides audit

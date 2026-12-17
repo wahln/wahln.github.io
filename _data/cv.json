@@ -1,0 +1,630 @@
+{
+  "cv": {
+    "sections": {
+      "Experience": [
+        {
+          "start_date": "2023-08",
+          "end_date": "present",
+          "location": "Heidelberg",
+          "position": "Research Group Leader “Radiotherapy Optimization”",
+          "company": "Division of Medical Physics in Radiation Oncology, German Cancer Research Center – DKFZ",
+          "summary": "Leading a research team focusing on computational modeling and integration of artificial intelligence in radiotherapy treatment planning and maintaining the open source dose calculation and treatment planning toolkits “matRad” and “pyRadPlan”."
+        },
+        {
+          "start_date": "2025-07",
+          "end_date": "2025-08",
+          "location": "Chiba, Japan",
+          "position": "Visiting Researcher",
+          "company": "Department of Accelerator and Medical Physics, National Institutes for Quantum Science and Technology",
+          "summary": "Working on computational and radiobiological modeling for ion therapy."
+        },
+        {
+          "start_date": "2019-09",
+          "end_date": "2023-07",
+          "location": "Heidelberg",
+          "position": "Postdoctoral Researcher &amp; Acting Group Lead “Radiotherapy Optimization”",
+          "company": "Division of Medical Physics in Radiation Oncology, German Cancer Research Center – DKFZ",
+          "summary": "Computational modeling in radiotherapy treatment planning and assembling a research team while maintaining the open source dose calculation and treatment planning toolkit “matRad”."
+        },
+        {
+          "start_date": "2018-08",
+          "end_date": "2019-08",
+          "location": "Heidelberg",
+          "position": "Postdoctoral Researcher &amp; Project Coordinator",
+          "company": "Division of Medical Physics in Radiation Oncology, German Cancer Research Center – DKFZ",
+          "summary": "Research in uncertainty quantification and probabilistic/robust treatment planning for particle therapy, maintenance of the open source toolkit “matRad”, and coordination of the Chilean-German Consortium for Medical Physics in Radiation Oncology (CGCoMPRO)."
+        },
+        {
+          "start_date": "2017-05",
+          "end_date": "2017-07",
+          "location": "Tübingen",
+          "position": "Visiting Researcher",
+          "company": "Group Probabilistic Numerics, Max Planck Institute for Intelligent Systems",
+          "summary": "Developing analytical probabilistic models for radiotherapy treatment plan quality indicators."
+        },
+        {
+          "start_date": "2015-06",
+          "end_date": "2015-07",
+          "location": "Tübingen",
+          "position": "Visiting Researcher",
+          "company": "Group Probabilistic Numerics, Max Planck Institute for Intelligent Systems",
+          "summary": "Working on numerical methods for accelerated analytical probabilistic dose calculation."
+        },
+        {
+          "start_date": "2014-07",
+          "end_date": "2014-09",
+          "location": "Heidelberg",
+          "position": "Research assistant",
+          "company": "German Cancer Research Center – DKFZ"
+        },
+        {
+          "start_date": "2012",
+          "end_date": "2017",
+          "position": "Freelancer",
+          "summary": "Metadata Annotation, Web-Programming, Research consulting."
+        },
+        {
+          "start_date": "2010",
+          "end_date": "2014",
+          "position": "Student teaching assistant",
+          "company": "Department of Physics &amp; Astronomy at the Heidelberg University"
+        },
+        {
+          "start_date": "2008",
+          "end_date": "2018",
+          "location": "Mannheim",
+          "position": "Student assistant",
+          "company": "“Explore Science”",
+          "summary": "Yearly educational event at the behest of the Klaus Tschira Foundation (KTS)."
+        },
+        {
+          "start_date": "2008-04",
+          "end_date": "2011-10",
+          "location": "Heidelberg",
+          "position": "IT Assistant",
+          "company": "HierEDV"
+        }
+      ],
+      "Education": [
+        {
+          "start_date": "2015-01",
+          "end_date": "2018-07",
+          "location": "Heidelberg",
+          "institution": "Division of Medical Physics in Radiation Oncology, German Cancer Research Center – DKFZ &amp; Heidelberg University",
+          "degree": "Dr. rer. nat.",
+          "area": "Physics",
+          "highlights": [
+            "Awarded the degree of Dr. rer. nat. graded summa cum laude for the thesis titled “Analytical models for Probabilistic Inverse Treatment Planning in Intensity-modulated Proton Therapy”."
+          ]
+        },
+        {
+          "start_date": "2011-10",
+          "end_date": "2014-03",
+          "location": "Heidelberg",
+          "institution": "Heidelberg University",
+          "degree": "M.Sc.",
+          "area": "Physics",
+          "highlights": [
+            "M.Sc. with overall grading “very good”, thesis: “Automated Voxel-based Penalty Adaption for ultra-fast Treatment Planning in Intensity-modulated Radiation Therapy”."
+          ]
+        },
+        {
+          "start_date": "2007-10",
+          "end_date": "2011-05",
+          "location": "Heidelberg",
+          "institution": "Heidelberg University",
+          "degree": "B.Sc.",
+          "area": "Physics",
+          "highlights": [
+            "B.Sc. with overall grading “good”, thesis: “Performance of the local on-line Tracking and of a Track-based Jet Trigger Algorithm for the ALICE TRD on the Basis of Monte-Carlo Simulations”."
+          ]
+        },
+        {
+          "start_date": "1999-10",
+          "end_date": "2007-06",
+          "location": "Weinheim",
+          "institution": "Dietrich-Bonhoeffer-Gymnasium",
+          "degree": "Abitur",
+          "highlights": [
+            "Higher education entrance qualification with overall grading of 1.4."
+          ]
+        }
+      ],
+      "Third-party Funding & Projects": [
+        {
+          "label": "2023 – 2026 · PI",
+          "details": "<strong>German-Israeli Cooperation in Cancer Research Project Ca 216</strong>: Development of Advanced Feasibility, Superiorization and Optimization Methods for Complex Inverse Treatment Problems in Radiation Therapy Treatment Planning (ca. 126 000 €; Principal Investigator)"
+        },
+        {
+          "label": "2022 – 2025 · CI",
+          "details": "<strong>NIH Award R01CA266467</strong>: Ionization Detail – Biologically based treatment planning for particle therapy beyond LET-RBE ($308 650 awarded to DKFZ; Principal Investigator: Prof. Jäkel, other Co-Investigator: Prof. Karger)"
+        },
+        {
+          "label": "2022 · PI",
+          "details": "<strong>Mathworks Community Toolbox Development Support</strong>: Development sparse linear algebra and DICOM plugins for matRad ($20 500; Principal Investigator)"
+        },
+        {
+          "label": "2021 – 2026 · PI",
+          "details": "<strong>DFG project support grant No. 443188743</strong>: Sustainable development of the open source radiotherapy dose calculation and optimization toolkit matRad (ca. 315 000 €; Principal Investigator)"
+        },
+        {
+          "label": "2021 – 2026 · PI",
+          "details": "<strong>DFG New Instrumentation for Research grant No. 457509854</strong>: HELIOS – Developing a HELium Imaging Oncology Scanner for Range Guided Radiotherapy (RGRT) for Non-Small Cell Lung Carcinoma (NSCLC) (ca. 187 000 € (of total project funds of ca. 950 000 €); Principal Investigator (Other PIs: Prof. Joao Seco, Prof. Oliver Jäkel))"
+        },
+        {
+          "label": "2021 – 2026 · CI",
+          "details": "<strong>HIDSS4Health Project</strong>: Inverse Radiotherapy Treatment Planning using Machine Learning Outcome Prediction Models (1 fully-funded PhD position; Co-Investigator (PIs: Prof. Martin Frank, Prof. Oliver Jäkel))"
+        }
+      ],
+      "Teaching": [
+        {
+          "label": "Summer term 2026",
+          "details": "<strong>Physics of charged particle therapy</strong>, full lecture series for physics master students, Heidelberg University"
+        },
+        {
+          "label": "2020, 2022, 2024",
+          "details": "<strong>Weiterbildung Medizinische Physik für PhysikerInnen</strong>, lectures on dose calculation &amp; optimization in an advanced training course for medical physics for physicists, Heidelberg University"
+        },
+        {
+          "label": "Winter terms, 2020 – 2022",
+          "details": "<strong>Tutorials for Medical Physics III</strong>, three computational treatment planning practicals on dose optimization, Heidelberg University"
+        },
+        {
+          "label": "Summer terms 2019 – 2025",
+          "details": "<strong>Physics of charged particle therapy</strong>, three lectures &amp; three practical courses for physics master students in the course of Prof. Joao Seco, Heidelberg University"
+        },
+        {
+          "label": "since 2019",
+          "details": "<strong>Medical Physics Seminar</strong>, Organization and hosting of a seminar series with invited and international speakers on frontier radiotherapy topics, German Cancer Research Center – DKFZ &amp; Heidelberg University"
+        },
+        {
+          "label": "since 2017",
+          "details": "<strong>Spezialkurs Partikeltherapie</strong>, yearly hands-on particle treatment planning course for professionals, German Cancer Research Center – DKFZ"
+        },
+        {
+          "label": "since 2020, 2015 – 2017",
+          "details": "<strong>Treatment Planning Course</strong>, yearly course for students within the Major in Cancer Biology programme, German Cancer Research Center – DKFZ"
+        },
+        {
+          "label": "Winter term 2015/2016",
+          "details": "<strong>Practical physics course for students of biotechnology</strong>, supervision &amp; evaluation of experiments on radioactive decay of 14 student groups, Department of Physics &amp; Astronomy, Heidelberg University"
+        },
+        {
+          "label": "Summer terms 2016, 2013, 2012",
+          "details": "<strong>Practical physics course for medical students</strong>, supervision &amp; evaluation of experiments on optics, acoustics, hydrodynamics &amp; electronics for 17 student groups (per course), Department of Physics &amp; Astronomy, Heidelberg University"
+        },
+        {
+          "label": "Winter term 2012/2013",
+          "details": "<strong>Basic course on key competences</strong>, continued supervision of a students group in 20 tutorials teaching key competences for study managing, Department of Physics &amp; Astronomy, Heidelberg University (included a three-days certified tutor qualification course)"
+        },
+        {
+          "label": "Winter terms 2012/2013 2011/2012",
+          "details": "<strong>Beginner's practical physics course</strong>, supervision &amp; evaluation of experiments on fourier optics &amp; RLC circuits for 20 student groups (per course), Department of Physics &amp; Astronomy, Heidelberg University"
+        }
+      ],
+      "Student Supervision": [
+        {
+          "label": "PhD · ongoing",
+          "details": "T. Becher: <em>Advanced Optimization and Superiorization methods for radiotherapy treatment planning</em>"
+        },
+        {
+          "label": "PhD · ongoing",
+          "details": "S. Facchiano: <em>Particle therapy treatment planning with nano-dosimetric ionization detail</em>"
+        },
+        {
+          "label": "PhD · ongoing",
+          "details": "R. Cristoforetti: <em>Biological and physical robustness in joint optimization of mixed-modality treatment plans</em>"
+        },
+        {
+          "label": "PhD · ongoing",
+          "details": "J. Hardt: <em>Dose simulations and treatment planning strategies using mixed Helium-Carbon Beams</em>"
+        },
+        {
+          "label": "PhD · ongoing",
+          "details": "T. Ortkamp: <em>Inverse Radiotherapy Treatment Planning using Machine Learning Outcome Prediction Models</em>"
+        },
+        {
+          "label": "MSc · ongoing",
+          "details": "M. Braunsburger: <em>Multivariate outcome-based planning methods across radiotherapy modalities</em>"
+        },
+        {
+          "label": "MSc · ongoing",
+          "details": "L. Reiche: <em>Differentiable dose calculation for photon and ion arc therapy dose-influence-free optimization</em>"
+        },
+        {
+          "label": "MSc · ongoing",
+          "details": "C. Leize: <em>A biological radiotherapy response model based on cluster dose</em>"
+        },
+        {
+          "label": "MSc · 2026",
+          "details": "L. Seckler: <em>A flexible framework for the evaluation of biological models in particle therapy</em>"
+        },
+        {
+          "label": "BSc · 2026",
+          "details": "S. Schulz: <em>A flexible framework for AI-based beamlet dose calculation algorithms</em>"
+        },
+        {
+          "label": "MSc · 2026",
+          "details": "F. Leininger: <em>Direct NTCP planning for Deep-Learning based outcome models</em>"
+        },
+        {
+          "label": "MSc · 2025",
+          "details": "V. Santiago: <em>Developing BayesDose: An uncertainty-aware AI-based dose-calculation engine</em>"
+        },
+        {
+          "label": "PostDoc · 2025",
+          "details": "A. Bennan: <em>Sustainable development of the open source treatment planning toolkit matRad</em>"
+        },
+        {
+          "label": "PhD · 2025",
+          "details": "N. Homolka: <em>Intensity-modulated dose calculation &amp; treatment planning for carbon ions</em>"
+        },
+        {
+          "label": "BSc · 2024",
+          "details": "L. Bucher: <em>Sequential Deep Neural Network Models for Proton Dose Calculation</em>"
+        },
+        {
+          "label": "BSc · 2024",
+          "details": "L. Seckler: <em>LET optimization in mixed-modality treatment plans</em>"
+        },
+        {
+          "label": "MSc · 2023",
+          "details": "T. Becher: <em>Pareto trade-offs in joint optimization of mixed-modality treatment plans</em>"
+        },
+        {
+          "label": "PhD · 2023",
+          "details": "P. Stammer: <em>Uncertainty quantification in Monte Carlo dose calculation algorithms for proton therapy</em>"
+        },
+        {
+          "label": "BSc · 2023",
+          "details": "L. Voss: <em>Bayesian LSTM networks for proton dose prediction</em>"
+        },
+        {
+          "label": "MSc · 2022",
+          "details": "M. Palkowitsch: <em>Robustness in jointly optimized mixed-modality treatment plans</em>"
+        },
+        {
+          "label": "MSc · 2022",
+          "details": "J. Hardt: <em>Efficient effect-based optimization strategies for (N)TCP based treatment planning</em>"
+        },
+        {
+          "label": "PhD · 2022, co-supervision",
+          "details": "A. Bennan: <em>Joint optimization of combined photon &amp; carbon ion therapy</em>"
+        },
+        {
+          "label": "BSc · 2022",
+          "details": "J. Kunz: <em>Accelerating the open-source treatment planning toolkit matRad with GPGPU computations</em>"
+        },
+        {
+          "label": "BSc · 2021",
+          "details": "M. W. Kheshfeh: <em>Development of an Unit-Testing-Framework for the open-source toolkit matRad</em>"
+        },
+        {
+          "label": "BSc · 2021",
+          "details": "R. Yulvina: <em>A bi-directional Python binding for the open-source toolkit matRad</em>"
+        },
+        {
+          "label": "MSc · 2020",
+          "details": "C. Hormazábal: <em>Dose and grading uncertainties in Xerostomia prediction using Machine Learning classification</em>"
+        },
+        {
+          "label": "MSc &amp; res. ass. · 2020",
+          "details": "P. Meder: <em>Heterogeneity corrections for analytical proton dose calculation algorithms</em>"
+        },
+        {
+          "label": "MSc &amp; res. ass. · 2019, co-supervision",
+          "details": "A. Neishabouri: <em>Performing proton dose calculation using Artificial Neural Networks</em>"
+        },
+        {
+          "label": "MSc · 2019, co-supervision",
+          "details": "A. Sage: <em>Efficient uncertainty propagation through MC dose calculations for radiation therapy</em>"
+        }
+      ],
+      "Honors and Awards": [
+        {
+          "title": "Associate Editor “International Journal of Particle Therapy” for the Special Issue “AI in particle therapy”",
+          "date": "2025",
+          "summary": "Appointment"
+        },
+        {
+          "title": "Associate Editor “Medical Physics”",
+          "date": "since 2021",
+          "summary": "Appointment"
+        },
+        {
+          "title": "Considered for an independent research group leader position at the University of Tübingen (no exact ranking communicated)",
+          "date": "2020",
+          "summary": "Position"
+        },
+        {
+          "title": "DEGRO Dissertation Award",
+          "date": "2019",
+          "summary": "Dissertation Award"
+        },
+        {
+          "title": "DKFZ PhD Poster Award",
+          "date": "2017",
+          "summary": "Poster Prize"
+        },
+        {
+          "title": "Science Slam, NCRO Meeting Dresden",
+          "date": "2016",
+          "summary": "Presentation Award"
+        },
+        {
+          "title": "Jugend denkt Zukunft, national winning team",
+          "date": "2006",
+          "summary": "School Award"
+        }
+      ],
+      "Invited & International Presentations": [
+        {
+          "label": "Symposium",
+          "details": "1st Serbian International Congress: From Basic Radiobiology towards Radiogenomics, Belgrade, 2026"
+        },
+        {
+          "label": "Seminar",
+          "details": "“Research Round” of the Department of Radiothreapy, Erasmus MC, Netherlands, 2026"
+        },
+        {
+          "label": "Workshop",
+          "details": "The 11th Annual Loma Linda workshop on Particle Imaging and Radiation Treatment Planning, Loma Linda, 2025"
+        },
+        {
+          "label": "Seminar",
+          "details": "Seminar for Department of Accelerator and Medical Physics, National Institutes for Quantum Science and Technology, Chiba, Japan, 2025"
+        },
+        {
+          "label": "Symposium",
+          "details": "31st DEGRO Congress, Artificial Intelligence in Radiotherapy, Dresden, 2025"
+        },
+        {
+          "label": "Seminar",
+          "details": "MIRO Seminar, Université catholique de Louvain, Brussels, 2025"
+        },
+        {
+          "label": "Seminar",
+          "details": "Physics Seminar, University of Bonn, 2025"
+        },
+        {
+          "label": "Seminar",
+          "details": "Biomedical Physics Seminar, University of Tübingen, 2025"
+        },
+        {
+          "label": "Seminar",
+          "details": "Memorial Sloan Kettering Cancer Center Medical Physics Seminar, New York City, 2024"
+        },
+        {
+          "label": "Seminar",
+          "details": "Harvard Mass General Radiation BioPhysics Seminar, Boston, 2024"
+        },
+        {
+          "label": "Symposium",
+          "details": "XChange 2024 – Artificial Intelligence in Radiation Oncology, München, 2024"
+        },
+        {
+          "label": "Symposium",
+          "details": "Hadron Therapy Symposium: Treatment Planning MasterClass, Thessaloniki, 2024"
+        },
+        {
+          "label": "Winter School",
+          "details": "Winterschule Pichl für Medizinische Physik, Pichl, 2024"
+        },
+        {
+          "label": "Workshop",
+          "details": "The 9th Annual Loma Linda workshop on Particle Imaging and Radiation Treatment Planning, Loma Linda, 2023"
+        },
+        {
+          "label": "Course",
+          "details": "3rd HITRIplus School – Specialised Course on Clinical Aspects of Heavy Ion Therapy Research, Online, 2023"
+        },
+        {
+          "label": "Seminar",
+          "details": "Harvard Mass General Radiation BioPhysics Seminar, Boston (Online), 2023"
+        },
+        {
+          "label": "Seminar",
+          "details": "U3 Seminar LMU München (Klinikum), München (Online), 2023"
+        },
+        {
+          "label": "Winter School",
+          "details": "Winterschule Pichl für Medizinische Physik (Spring Edition), Pichl, 2023"
+        },
+        {
+          "label": "Summer School",
+          "details": "Summer School in Medical Physics 2023 in Chile: The role of imaging in the radiotherapy process, Santiago de Chile, 2022"
+        },
+        {
+          "label": "Workshop",
+          "details": "Scientific multi-disciplenary workshop at the Clínica Alemana (CAS), Santiago de Chile, 2022"
+        },
+        {
+          "label": "Workshop",
+          "details": "Emerging Techniques in Radiotherapy &amp; Hands-on matRad Tutorial (Pontifical Catholic University of Chile), Santiago de Chile, 2022"
+        },
+        {
+          "label": "Summer School",
+          "details": "4th Virtual Summer School 2022: Radiobiology and Radiobiological Modelling for Radiotherapy, Heidelberg/Online, 2022"
+        },
+        {
+          "label": "Course",
+          "details": "ECMP Refresher Course: Radiotherapy – Open Source Software for Radiotherapy Physics Research, Dublin, 2022"
+        },
+        {
+          "label": "Course",
+          "details": "ESMPE European School for Medical Physics Experts: Adaptive Radiotherapy: Pros and Cons of In-room versus Out-of-Room Imaging, Dublin, 2022"
+        },
+        {
+          "label": "Course",
+          "details": "Specialised Hadron Therapy Training Course, Online, 2022"
+        },
+        {
+          "label": "Winter School",
+          "details": "Winterschule Pichl für Medizinische Physik (Summer Edition), Pichl, 2022"
+        },
+        {
+          "label": "Workshop",
+          "details": "The mathematics of modern radiation therapy, Medellin (Online), 2021"
+        },
+        {
+          "label": "Workshop",
+          "details": "Course – Proton Therapy: the challenges and the opportunities, UT Austin Portugal Programm, Online, 2021"
+        },
+        {
+          "label": "Seminar",
+          "details": "Medical Physics Seminar, Brigham and Women's Hospital/Dana-Farber Cancer Institute/Harvard Medical School, Boston (Online), 2021"
+        },
+        {
+          "label": "Summer School",
+          "details": "Virtual Summer School 2021: Image Guided Radiation Therapy (IGRT) and Advanced Treatment Techniques, Heidelberg/Online, 2021"
+        },
+        {
+          "label": "Summer School",
+          "details": "3rd Virtual Summer School in Medical Physics: Applied Computational Methods for Radiotherapy, Heidelberg/Online, 2021"
+        },
+        {
+          "label": "Summer School",
+          "details": "HITRIplus Heavy Ion Therapy Masterclass School, Sarajevo/Online, 2021"
+        },
+        {
+          "label": "Public",
+          "details": "Interactive introduction of Ion Therapy to the General Public within the program “Physik am Samstag” at University of Mainz (Online), 2021"
+        },
+        {
+          "label": "Workshop",
+          "details": "The 7th Annual Loma Linda workshop on Particle Imaging and Radiation Treatment Planning, Loma Linda (Online), 2021"
+        },
+        {
+          "label": "Workshop",
+          "details": "The 5th Annual Loma Linda workshop on Particle Imaging and Radiation Treatment Planning, Loma Linda, 2019"
+        },
+        {
+          "label": "Highlight",
+          "details": "Highlight presentation at the 19th ICCR, Montréal, 2019"
+        },
+        {
+          "label": "Workshop",
+          "details": "DGMP – Working Group Computer, Aachen, 2019"
+        },
+        {
+          "label": "Symposium",
+          "details": "ESTRO 38, Milan, Italy, 2019 (as co-author)"
+        },
+        {
+          "label": "Seminar",
+          "details": "Karlsruhe Institute of Technology, Germany, 2019"
+        },
+        {
+          "label": "Workshop",
+          "details": "1st ESTRO Physics Workshop, Glasgow, UK, 2017"
+        },
+        {
+          "label": "Seminar",
+          "details": "UniversitätsSpital Zürich, Switzerland, 2017"
+        },
+        {
+          "label": "Seminar",
+          "details": "Universitair Medisch Centrum Utrecht, Netherlands, 2014"
+        }
+      ],
+      "Community, Outreach & Memberships": [
+        {
+          "label": "since 2026",
+          "details": "Co-founder and Member of the Initiative Resource Sharing for Radiotherapy (rs4rt.org)"
+        },
+        {
+          "label": "2026",
+          "details": "Co-organizer of the DoseRad2026 challenge on AI-based dose calculation surrogate models"
+        },
+        {
+          "label": "2025",
+          "details": "Co-organizer of the SynthRad2025 challenge on AI-generation of synthetic CTs"
+        },
+        {
+          "label": "since 2024",
+          "details": "Member of the AI subcommittee of the Particle Therapy Co-Operative Group (PTCOG)"
+        },
+        {
+          "label": "2024",
+          "details": "Chair of the ESTRO Physics Workshop 2024 Topic on “Resource sharing: open-source software &amp; development in radiotherapy”"
+        },
+        {
+          "label": "since 2023",
+          "details": "Corresponding member of the America Association of Physicists in Medicine (AAPM)"
+        },
+        {
+          "label": "2023",
+          "details": "Course lead for the 5th Summer School in Medical Physics: Data Science and Machine Learning in Radiotherapy, Heidelberg/Online"
+        },
+        {
+          "label": "2023",
+          "details": "Co-organization of a high school students day on particle physics within the MINT100 program, Heidelberg"
+        },
+        {
+          "label": "2021",
+          "details": "Organization of the first HITRIplus Heavy Ion Therapy Masterclass School"
+        },
+        {
+          "label": "since 2019",
+          "details": "Organization of a weekly Medical Physics Seminar with invited (international) speakers for the Research Program “Imaging and Radiooncology” at DKFZ"
+        },
+        {
+          "label": "since 2019",
+          "details": "Establishing a “Particle Therapy Master Class” for school children (in cooperation with CERN, GSI &amp; the Heidelberg Life Science Lab) with the first successful pilot in March 2019"
+        },
+        {
+          "label": "since 2019",
+          "details": "Member of the Deutsche Gesellschaft für Radioonkologie (DEGRO)"
+        },
+        {
+          "label": "since 2019",
+          "details": "Member of the Deutsche Gesellschaft für Medizinische Physik (DGMP)"
+        },
+        {
+          "label": "2018 – 2020",
+          "details": "Project coordinator within the Chilean-German Consortium for Medical Physics in Radiation Oncology (CGCoMPRO) sponsored by the German Federal Minstry of Education and Research, organizing multiple workshops in Santiago de Chile"
+        },
+        {
+          "label": "since 2018",
+          "details": "Occasional reviews for Medical Physics, International Journal of Radiation Oncology*Biology*Physics, Physics in Medicine and Biology, Radiation Oncology, Physica Medica: European Journal of Medical Physics, and Strahlentherapie &amp; Onkologie"
+        },
+        {
+          "label": "since 2017",
+          "details": "Member of the European Society for Radiotherapy &amp; Oncology (ESTRO)"
+        },
+        {
+          "label": "2016",
+          "details": "Referee for “Jugend forscht”, Europe's biggest youth science &amp; technology competition"
+        },
+        {
+          "label": "since 2015",
+          "details": "Co-hosting a YouTube channel (Physiktutorium) with instructional physics videos for students"
+        },
+        {
+          "label": "since 2015",
+          "details": "Continuous contribution to the open source radiation therapy treatment planning toolkit <code>matRad</code> (<a href=\"http://www.matrad.org\">http://www.matrad.org</a>)"
+        },
+        {
+          "label": "2015",
+          "details": "Supporting the organization of the Machine Learning Summer School (MLSS), Tübingen"
+        },
+        {
+          "label": "2009 – 2017",
+          "details": "Helper in the International Summer School for German Language and Culture at the Heidelberg University"
+        },
+        {
+          "label": "2008 – 2018",
+          "details": "Assisting at “Explore Science”, a yearly educational scientific event at the behest of the Klaus Tschira Foundation"
+        },
+        {
+          "label": "since 2007",
+          "details": "Member of the German Physical Society (DPG)"
+        },
+        {
+          "label": "2003",
+          "details": "Participation in a one-month school exchange with Hunterdon Central Regional High School, NJ, USA, within the German American Partnership Program (GAPP)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{% comment %}
+  Site partial: dated entries (RenderCV NormalEntry) in sections without a dedicated
+  al_folio_cv layout. Fields: date or start_date/end_date, name, url, location,
+  summary, highlights; optional `tag` (short label such as PI/CI).
+{% endcomment %}
+<div class="cv-rows">
+  {% for entry in entries %}
+    {% capture when %}
+      {% if entry.date %}
+        {{ entry.date }}
+      {% elsif entry.start_date %}
+        {{ entry.start_date | split: '-' | first }}
+        {% if entry.end_date == 'present' %}– present{% elsif entry.end_date %}– {{ entry.end_date | split: '-' | first }}{% endif %}
+      {% endif %}
+    {% endcapture %}
+    <div class="cv-when">{{ when | strip_newlines | normalize_whitespace | strip }}</div>
+    <div class="cv-what">
+      <div class="cv-name">
+        {% if entry.tag %}<span class="cv-tag">{{ entry.tag }}</span>{% endif %}
+        {% if entry.url %}<a href="{{ entry.url }}" target="_blank">{{ entry.name }}</a>{% else %}{{ entry.name }}{% endif %}
+      </div>
+      {% if entry.location %}<div class="cv-sub">{{ entry.location }}</div>{% endif %}
+      {% if entry.summary %}<div class="cv-summary">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</div>{% endif %}
+      {% if entry.highlights %}
+        <ul class="cv-highlights">
+          {% for item in entry.highlights %}
+            <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>

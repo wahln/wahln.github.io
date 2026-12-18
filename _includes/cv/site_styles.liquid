@@ -1,0 +1,49 @@
+{% comment %}
+  Styles for cv/entries.liquid and cv/one_lines.liquid. Inline so PurgeCSS (which only
+  rewrites files in assets/css) leaves them alone; colours come from the theme variables,
+  so light and dark mode both work.
+{% endcomment %}
+<style>
+  .cv-rows {
+    display: grid;
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    column-gap: 1.25rem;
+    row-gap: 0.9rem;
+    font-weight: 300;
+  }
+  .cv-rows.cv-compact { row-gap: 0.45rem; }
+  .cv-when {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--global-theme-color);
+    text-align: right;
+    padding-top: 0.15rem;
+  }
+  .cv-name { font-weight: 600; }
+  .cv-sub { font-size: 0.85rem; color: var(--global-text-color-light); }
+  .cv-summary { margin-top: 0.15rem; }
+  .cv-highlights {
+    margin: 0.25rem 0 0;
+    padding-left: 1.1rem;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+  }
+  .cv-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 600;
+    min-width: 3.2rem;
+    text-align: center;
+    padding: 0 0.4rem;
+    margin-right: 0.45rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.2rem;
+    color: var(--global-text-color-light);
+    vertical-align: 0.1em;
+  }
+  @media (max-width: 575px) {
+    .cv-rows { grid-template-columns: minmax(0, 1fr); row-gap: 0.15rem; }
+    .cv-when { text-align: left; }
+    .cv-what { margin-bottom: 0.6rem; }
+  }
+</style>

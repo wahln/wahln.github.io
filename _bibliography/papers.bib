@@ -318,6 +318,7 @@
   urldate = {2026-07-22},
   abstract = {Abstract                            Background                                Nanodosimetry relates the cumulative or statistical moments of Ionization Detail (ID) with biological endpoints of relevance to cancer radiotherapy using charged particles. This association suggests to develop an additional physics‐detailed layer of modeling that may complement biological modeling and treatment planning. The recently introduced                 cluster dose                 may serve as a purely physical quantity bridging the                 Ionization Parameter                 () to the macroscopic treatment planning scale.                                                        Purpose               In this work, we developed a framework to enable flexible and direct cluster dose optimization using a pencil‐beam algorithm, which we validated with condensed history Monte Carlo (MC)~simulations.                                         Methods               Cluster dose combines the contributions to  from all particles within a macroscopic volume. Our framework, implemented in the open source planning toolkit matRad, utilizes the particle and energy‐dependent  values from an ID database precomputed from MC track strucure (MCTS) simulations. First, we create pencil‐beam (PB) kernels, including fluence spectra, from condensed history MC simulations. For a water box phantom and a representative prostate patient, we create treatment plans optimized on dose and cluster dose  coverage and homogeneity for protons, helium and carbon ions. Plans were validated with Geant4/TOPAS MC.                                         Results               Our framework provided accurate, practical cluster dose calculation and planning. PB algorithms achieve typical accuracy for cluster dose calculation comparable to dose calculation. Recalculation with TOPAS on the box phantom yielded 3D gamma passing rates (GPRs) greater than . For the prostate patient, GPRs exceeded . Both used the  criterion with a threshold of  of the maximum dose. Using cluster dose  optimization, homogeneous cluster dose target coverage was achieved in all plans. A constant cluster dose prescription across all ion species shows the expected decrease in required absorbed dose for heavier~ions.                                         Conclusions               We demonstrate that fast, direct cluster dose calculation and optimization is feasible using MC validated planning with PB algorithms. Cluster dose prescription and optimization results in the expected cluster dose coverage and physical dose levels depending on the respective primary~ion.},
   langid = {english},
+  userb = {{writing – review & editing, conceptualization, software, methodology, supervision, funding acquisition}},
   keywords = {Physics - Medical Physics}
 }
 
@@ -604,6 +605,7 @@
   doi = {10.1007/978-3-662-47244-6},
   url = {http://link.springer.com/10.1007/978-3-662-47244-6},
   isbn = {978-3-662-47243-9},
+  langid = {ngerman},
   usera = {{author}},
   userb = {{shared authorship on full textbook}}
 }
@@ -618,6 +620,7 @@
   doi = {10.1007/978-3-662-47244-6},
   url = {http://link.springer.com/10.1007/978-3-662-47244-6},
   isbn = {978-3-662-59395-0},
+  langid = {ngerman},
   preview = {phystut-cover.jpg},
   selected = {true},
   usera = {{author}},
@@ -920,9 +923,10 @@
   title = {Generating synthetic computed tomography for radiotherapy: SynthRAD2025 challenge report},
   shorttitle = {Generating synthetic computed tomography for radiotherapy},
   author = {Rogowski, Viktor and Terpstra, Maarten L. and Wahl, Niklas and Kamp, Florian and family=Bijl, given=Erik, prefix=van der, useprefix=true and Galapon, Arthur Jr. and Kurz, Christopher and Xin, Bowen and Sun, Zhengxiang and Min, Hollie and Belous, Gregg and Dowling, Jason and Xia, Yan and Mei, Siyuan and Fan, Fuxin and Longuefosse, Arthur and Sequeiro Gonzalez, Javier and Diaz Benito, Miguel and Martin, Alvaro Garcia and Baldacci, Fabien and Boussot, Valentin and Hémon, Cédric and Nunes, Jean-Claude and Dillenseger, Jean-Louis and Zhang, Zhiyuan and Cai, Jinghua and Bing, Han and Zuopeng, Tan and Brioso, Ricardo and Loiacono, Daniele and Landry, Guillaume and Thummerer, Adrian and Maspero, Matteo},
-  date = {2026-12-02},
+  date = {2027-03},
   journaltitle = {Medical Image Analysis},
   shortjournal = {Med. Image Anal.},
+  volume = {117},
   eprint = {2605.13555},
   eprinttype = {arXiv},
   eprintclass = {physics.med-ph},
@@ -934,6 +938,23 @@
   abstract = {Radiation therapy (RT) requires precise dose delivery to tumors while sparing surrounding healthy tissues over multiple fractions. Computed tomography (CT) is fundamental for treatment planning, providing the electron density necessary for accurate dose calculation. However, repeated CT acquisitions introduce additional radiation exposure and logistical burdens, particularly within adaptive radiotherapy workflows. While magnetic resonance imaging (MRI) offers superior soft-tissue contrast, it lacks electron density information. Conversely, cone-beam CT (CBCT) enables daily three-dimensional imaging at the treatment unit but requires correction for reliable dose calculation. Synthetic CT (sCT) generation addresses these limitations by converting MRI or CBCT into CT-equivalent images with accurate Hounsfield Unit (HU) values, enabling MRI-only RT and CBCT-based adaptive workflows. Building on the SynthRAD2023 framework, the SynthRAD2025 challenge benchmarked sCT generation methods on a significantly larger multi-center dataset. This cohort included 2362 patients from five European centers and covered three anatomically complex regions: head and neck, thorax, and abdomen. The challenge was divided into two tasks: MRI-to-CT (890 cases) and CBCT-to-CT (1472 cases). Evaluation of sCT included image similarity metrics (MAE, PSNR, MS-SSIM), automatic segmentation from sCT (Dice, HD95), and dosimetric accuracy derived from photon and proton treatment plans. The challenge attracted substantial participation (803 single users), resulting in 12 and 13 valid submissions for Tasks 1 and 2, respectively. In Task 1, the top-performing method achieved an MAE value of 64.8 ± 21.3 HU, PSNR of ∼30 dB, MS-SSIM of ∼0.936, Dice up to 0.79, and photon γ2\%/2mm pass rates above 98\%. In Task 2, performance improved further, with an MAE value of 48.3 ± 13.4 HU, PSNR up to 32.6 dB, MS-SSIM up to 0.968, Dice up to 0.86, and photon γ-pass rates exceeding 99\%. Proton γ-pass rates reached approximately 85\% and 89\% for Tasks 1 and 2, respectively. Correlation analysis showed strong relationships between image similarity and segmentation metrics (ρ=0.78–0.79 between MS-SSIM and Dice), but only moderate associations with dose metrics, confirming that image quality alone is not a sufficient surrogate for dosimetric accuracy. Across anatomical regions, head-and-neck cases achieved the most consistent performance, whereas thoracic and abdominal cases showed greater variability due to motion and anatomical complexity. Qualitative analysis demonstrated that residual errors are concentrated at tissue interfaces, particularly at air-tissue and bone boundaries, and propagate along beam paths, affecting proton dose calculations more strongly than photon dose calculations. SynthRAD2025 advances the benchmarking of sCT generation across diverse anatomical regions and demonstrates that deep learning methods can produce high-quality, clinically relevant sCTs, particularly for CBCT-to-CT synthesis. The results identify persistent challenges in MRI-to-CT translation and underscore the need for multi-metric evaluation, especially dose-based assessment, for robust clinical validation. These findings support the continued development and clinical translation of CT-free radiotherapy.},
   userb = {{writing – review & editing, data curation, software, methodology, project administration}},
   keywords = {Deep learning,Medical image synthesis,Radiotherapy,Synthetic CT generation}
+}
+
+@article{Ross2008,
+  title = {Measurement of multiple scattering of 13 and electrons by thin foils},
+  author = {Ross, C. K. and McEwen, M. R. and McDonald, A. F. and Cojocaru, C. D. and Faddegon, B. A.},
+  date = {2008-09},
+  journaltitle = {Medical Physics},
+  shortjournal = {Med. Phys.},
+  volume = {35},
+  number = {9},
+  pages = {4121--4131},
+  issn = {0094-2405, 2473-4209},
+  doi = {10.1118/1.2968095},
+  url = {https://aapm.onlinelibrary.wiley.com/doi/10.1118/1.2968095},
+  urldate = {2026-12-17},
+  abstract = {To model the transport of electrons through material requires knowledge of how the electrons lose energy and scatter. Theoretical models are used to describe electron energy loss and scatter and these models are supported by a limited amount of measured data. The purpose of this work was to obtain additional data that can be used to test models of electron scattering. Measurements were carried out using 13 and                              pencil beams of electrons produced by the National Research Council of Canada research accelerator. The electron fluence was measured at several angular positions from 0° to 9° for scattering foils of different thicknesses and with atomic numbers ranging from 4 to 79. The angle,                              , at which the fluence has decreased to                              of its value on the central axis was used to characterize the distributions. Measured values of                              ranged from 1.5° to 8° with a typical uncertainty of about 1\%. Distributions calculated using the EGSnrc Monte Carlo code were compared to the measured distributions. In general, the calculated distributions are narrower than the measured ones. Typically, the difference between the measured and calculated values of                              is about 1.5\%, with the maximum difference being 4\%. The measured and calculated distributions are related through a simple scaling of the angle, indicating that they have the same shape. No significant trends with atomic number were observed.},
+  langid = {english}
 }
 
 @inproceedings{SantiagoAguilar2025,
@@ -1282,6 +1303,25 @@
   keywords = {demons,heuristic methods,image registration,nonrigid registration}
 }
 
+@article{Vilches2009,
+  title = {Multiple scattering of 13 and 20 MeV electrons by thin foils: A Monte Carlo study with GEANT, Geant4, and PENELOPE},
+  shorttitle = {Multiple scattering of 13 and 20 MeV electrons by thin foils},
+  author = {Vilches, M. and García-Pareja, S. and Guerrero, R. and Anguiano, M. and Lallena, A. M.},
+  date = {2009},
+  journaltitle = {Medical Physics},
+  shortjournal = {Med. Phys.},
+  volume = {36},
+  pages = {3964--3970},
+  issn = {2473-4209},
+  doi = {10.1118/1.3183501},
+  url = {https://onlinelibrary.wiley.com/doi/abs/10.1118/1.3183501},
+  urldate = {2026-12-17},
+  abstract = {Purpose: In this work, recent results from experiments and simulations (with EGSnrc) performed by Rosset al. [Med. Phys. 35, 4121–4131 (2008)] on electron scattering by foils of different materials and thicknesses are compared to those obtained using several Monte Carlo codes. Methods: Three codes have been used: GEANT (version 3.21), Geant4 (version 9.1, patch03), and PENELOPE (version 2006). In the case of PENELOPE, mixed and fully detailed simulations have been carried out. Results: Transverse dose distributions in air have been obtained in order to compare with measurements. The detailed PENELOPE simulations show excellent agreement with experiment. The calculations performed with GEANT and PENELOPE (mixed) agree with experiment within 3\% except for the Be foil. In the case of Geant4, the distributions are 5\% narrower compared to the experimental ones, though the agreement is very good for the Be foil. Transverse dose distribution in water obtained with PENELOPE (mixed) is 4\% wider than those calculated by Rosset al. using EGSnrc and is 1\% narrower than the transverse dose distributions in air, as considered in the experiment. Conclusions: All the codes give a reasonable agreement (within 5\%) with the experimental results for all the material and thicknesses studied.},
+  issue = {9Part1},
+  langid = {english},
+  keywords = {Angular distribution,Applications,Dose-volume analysis,dosimetry,electron beams,Electron beams,Electron scattering,Electron sources,foils,Monte Carlo methods,Monte Carlo simulation,multiple scattering,Multiple scattering,Photons,Positrons,radiation therapy,Scattering theory,Water vapor}
+}
+
 @online{Voss2023,
   title = {BayesDose: Comprehensive proton dose prediction with model uncertainty using Bayesian LSTMs},
   shorttitle = {BayesDose},
@@ -1552,6 +1592,23 @@
   langid = {english}
 }
 
+@incollection{Wahl2027,
+  title = {Treatment Planning},
+  booktitle = {Introduction to particle therapy},
+  author = {Wahl, Niklas and Bauer, Julia and Bennan, Amit Ben Antony and Cristoforetti, Remo and Mein, Stewart},
+  editor = {Foka, Panagiota and Seco, Joao and Vretenar, Maurizio},
+  date = {2027},
+  origdate = {2026-12-01},
+  edition = {1},
+  pages = {241--327},
+  publisher = {CRC Press},
+  location = {Boca Raton, FL, USA},
+  doi = {10.1201/9781003460015-6},
+  booksubtitle = {{An Educational Handbook}},
+  isbn = {978-1-003-46001-5},
+  userb = {{writing – review & editing, data curation, software, methodology, project administration}}
+}
+
 @unpublished{Wieser2016a,
   type = {{Oral Presentation}},
   title = {Analytical probabilistic modeling of range and setup uncertainties in carbon ion therapy planning},
@@ -1783,20 +1840,4 @@
   abstract = {Objective: Deep learning (DL) methods enable photon dose calculation under two main coordinate representations: Beam’s Eye View (BEV) and patient coordinates. We evaluate dose calculation accuracy and speed under these coordinate paradigms and with representative DL models within a unified dataset and pipeline, and introduce two lightweight models for fast photon dose calculation. Approach: Planning computed tomography (CT) scans and volumetric modulated arc therapy (VMAT) plans from 24 prostate cancer patients were used. Monte Carlo (MC) simulation generated 5940, 540, and 3053 segment doses for training (11 patients), validation (3), and testing (10), respectively. For BEV, we used a combination of convolutional neural network (CNN) and convolutional long short-term memory network (ConvLSTM) called CNN-ConvLSTM, a CNN-Mamba combination (CNN-Mamba), a transformer-based architecture (DoTA), and a cascaded 3D UNet (C3D). These were trained on CT and segment-projection BEV cuboids. For patient coordinates, the DeepDose individual segment dose prediction framework implemented with C3D (DeepDose-C3D) was trained on cropped CT volumes with four physical inputs. Segment and plan dose accuracy were assessed using local gamma passing rates γPR (2\%/3 mm and 1\%/3 mm) and dose–volume histogram metrics. Dose calculation times (inference plus pre/post-processing) were measured on three different GPUs. Results: All five models achieved mean local γPR values ≥91.0\% (2\%/3 mm) for segment doses and ≥99.0\% (1\%/3 mm) for plan doses. Mean per-segment dose calculation times were 79, 67, 298, 490, 356 ms for CNN-ConvLSTM, CNN-Mamba, DoTA, C3D, and DeepDose-C3D, respectively. On the latest-generation GPU avaliable, the corresponding per-plan (average 305 segments) dose calculation times were 5.5, 6.2, 33.6, 38.7 35.4 s. Significance: Both BEV- and patient-coordinate DL methods achieved accurate photon plan dose calculation, with BEV-based approaches showing more robust segment performance. CNN-ConvLSTM and CNN-Mamba retain comparable accuracy at lower computational cost, enabling fast photon dose calculation.},
   langid = {english},
   userb = {{writing – review & editing, conceptualization, software, methodology, supervision}}
-}
-
-@incollection{zotero-item-5759,
-  title = {Treatment Planning},
-  booktitle = {Introduction to particle therapy},
-  author = {Wahl, Niklas and Bauer, Julia and Bennan, Amit Ben Antony and Cristoforetti, Remo and Mein, Stewart},
-  editor = {Foka, Panagiota and Seco, Joao and Vretenar, Maurizio},
-  date = {2027},
-  origdate = {2026-12-01},
-  edition = {1},
-  pages = {241--327},
-  publisher = {CRC Press},
-  location = {Boca Raton, FL, USA},
-  doi = {10.1201/9781003460015-6},
-  booksubtitle = {{An Educational Handbook}},
-  isbn = {978-1-003-46001-5}
 }

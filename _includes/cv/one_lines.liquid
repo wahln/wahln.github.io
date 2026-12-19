@@ -1,0 +1,10 @@
+{% comment %}
+  Site partial: one-line entries (RenderCV OneLineEntry: label, details) as a compact
+  two-column list; optional `tag` (short label such as PhD or Seminar).
+{% endcomment %}
+<div class="cv-rows cv-compact">
+  {% for entry in entries %}
+    <div class="cv-when">{{ entry.label }}</div>
+    <div class="cv-what">{% if entry.tag %}<span class="cv-tag">{{ entry.tag }}</span>{% endif %}{{ entry.details }}</div>
+  {% endfor %}
+</div>
